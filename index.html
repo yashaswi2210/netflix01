@@ -1,0 +1,482 @@
+<!--Netflix page-->
+<!-- singup page-->
+<html lang="en">
+<head>
+  <link rel="icon" href="">
+  <style>
+    .ls{
+	  position:absolute;
+	  display:flex;
+	  margin-top:-70px;
+	  margin-left:85%;
+	  padding:8px;
+	  gap:25px;
+	   text-wrap: pretty;
+		flex-wrap:wrap;
+	  } 
+	  .ls button {
+	      border:none;
+		  border-radius:5px;
+		  outline:none;
+		  width:60px;
+		  height:30px;
+		  background-color:white;
+		  color:black;
+	  }
+	  .ls select{
+	      border:none;
+		  border-radius:5px;
+		  outline:none;
+		  width:80px;
+		  height:30px;
+		  background-color:black;
+		  color:white;
+	  }
+	  body{
+	     background-color:#000;
+	   }
+	  .d{
+	     display:flex;
+		 margin-top:10vh;
+		 margin-left:15vh;
+	     width:80%;
+         height: 50vh;
+		 background-image:url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1280,h_720,q_75,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6IlwvZlwvZjU2MmFhZjQtNWRiYi00NjAzLWEzMmItNmVmNmMyMjMwMTM2XC9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.LOYKSxIDqfPwWHR0SSJ-ugGQ6bECF0yO6Cmc0F26CQs");
+		 color:white;
+		 background-repeat:no-repeat;
+		 justify-content:center;
+		 padding:33px;
+		 background-color: rgba(0, 0, 0, 0.5);
+		 text-wap:wrap;
+		 flex-wrap:wrap;
+		 border-radius:20px;
+		 }
+            .d1 p{
+                font-size:35px;
+				font-family:sans-serif;
+            }
+            .d1 input {
+                outline: none;
+                border: none;
+                font-size :30px;
+            }
+            .d1 button{
+                 border: none;
+                 border-radius:3px;
+                 width:120px;
+                 height:35px;
+                 background-color:red;
+                 padding: auto;
+            }
+            .g{
+                display: flex;
+                gap:12px;
+                margin-top: 12px;
+				}
+				.d1 span{
+				font-size:18px;
+				}
+	         .flixcards{
+	           display:flex;
+			   direction:row;
+			  position:relative;
+			  margin-top:120px;
+			  justify-content:space-evenly;
+			  gap:15px;
+			  flex-wrap:wrap;
+			 }
+			 .flixcards img {
+			 width:280px;
+			 height:340px;
+			 }
+			.ddd{
+			   width:280px;
+			   height:340px;
+			   border:1px solid white;
+			   text-align:center;
+			   padding-top:8px;
+			   justify-content:space-evenly;
+			   border-radius:5px;
+			   transition:600ms;
+			   }
+			   #T{
+			     position:absolute;
+				 margin-top:35px;
+				 margin-left:35px;
+			     color:white;
+				 font-size:35px;
+			   }
+			   #T:hover{
+			      color:red;
+			   }
+			    .ddd:hover{
+			     transform:scale(1.1);
+			   }
+			   .moreflex{
+			      width:100%;
+				  height:10%;
+			      display:flex;
+				  direction:row;
+				  gap:5px;
+				  justify-content:center;
+				  text-align:left;
+				  flex-wrap:wrap;
+			   }
+			  .morebox{
+			     width:50%;
+			     border-radius:3px;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				 box-shadow:0 0 0 8px black;
+				 font-size:20px;
+				 padding-top:15px;
+				 padding-left:4px;
+				 padding-right:4px;
+				 padding-bottom:5px;
+				 color:#fff;
+				 }
+				  .qflex{
+				   
+				   color:white;   
+				   gap:15px;
+				   display:flex;
+				   margin-left:25%;
+				   width:30%;
+				   flex-wrap:wrap;
+				   flex-direction: column;  
+				 }
+				 .q{
+				    display:flex;
+				  color:#fff;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				 padding:2px;
+				 height:50px;
+				 border-radius:3px;
+				 
+				
+				 }
+				 .q1{
+				 width:750px;
+				  display:flex;
+				  color:#fff;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				 padding:2px;
+				 border-radius:3px;
+				 }
+				 .q2{
+				  width:750px;
+				  display:flex;
+				  color:#fff;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				 padding:2px;
+				 border-radius:3px;
+				
+				 }
+				 .q3{
+				 width:750px;
+				  display:flex;
+				  color:#fff;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				 padding:2px;
+				 border-radius:3px;
+				 }
+				  .b{
+				 margin-left:72%;
+				 padding-left:2px;
+				  padding:2px;
+				  outline:none;
+				  border:none;
+				  color:#fff;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				 font-size:1.5em;
+				     position: relative;
+					left: 57px;
+				 }
+				 .b1{
+				 margin-left:72%;
+				 padding-left:2px;
+				  padding:2px;
+				  outline:none;
+				  border:none;
+				  color:#fff;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				 font-size:1.5em;
+				     position: relative;
+					left: -27px;
+				 }
+				 .b2{
+				 margin-left:72%;
+				 padding-left:2px;
+				  padding:2px;
+				  outline:none;
+				  border:none;
+				  color:#fff;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				 font-size:1.5em;
+				     position: relative;
+					left: 39px;
+				 }
+				 .b3{
+				 margin-left:72%;
+				 padding-left:2px;
+				  padding:2px;
+				  outline:none;
+				  border:none;
+				  color:#fff;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				 font-size:1.5em;
+				 position: relative;
+				  left: 59px;
+				 }
+				 h2{
+				 color:#fff;
+				 }		
+                .r{
+				      position: relative;
+                     margin-top: 50;
+                     margin-left: 400px;
+                  }	
+                   .r  p{
+				     color:white;
+					 font-size:1.2em;
+                   }
+				    .e{
+					  position:relative;
+					 margin-left:60vh;
+					  display:flex;
+					  flex-wrap:wrap;
+					  gap:5px;
+					}
+				   .i input {
+				     position:relative;
+					 margin-top:1.5vh;
+				     border:none;
+					 outline:none;
+					  width:50vh;					  
+					  height:40px;
+					  font-size:1.2em;
+					  border-radius:3px;
+				   }
+				   .g button{
+				      margin-left:15px;
+				      border:none;
+					  outline:none;
+                      width:120px;					  
+					  height:40px;
+					  font-size:1.2em;
+					  background-color:red;
+					  font-family:Angsana New; 
+                      border-radius:3px;					  
+				   }  
+                   .h1{
+					 margin-left:51vh;
+					 margin-top:25vh;
+ 				     }
+					 #s{
+					  position:relative;
+					  margin-top:15px;
+					  margin-left:12vh;
+					  color:white;
+					 }
+					 .s{
+					   font-size:1.2em;
+					 }
+					 footer{
+					  color:white;
+					  display:flex;
+					  flex-wrap:wrap;
+					  flex-direction:column;
+					  gap:5px;
+					 }
+					 output{
+					   color:white;
+					 }
+					 .div1{
+					   color:#fff;
+				 background:linear-gradient(#b26a6a,#854f4f);
+				  width:750px;
+				  height:50px;
+					 }
+					 footer{
+  background:#000009;	
+  display:flex;
+  justify-content:space-between;  
+  padding:120px;
+  color:#ddd;
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:200px 200px 200px 200px; 
+   grid-template-rows:35px 35px 35px 35px;
+}
+.se{ 
+    outline:none;
+	border:none;
+	font-size:1em;
+	width:12vh;
+	background-color:black;
+	color:white;
+	
+}
+#seb{
+  height:5vh;
+  outline:none;
+	border:none;
+	background-color:black;
+	color:white;
+	border-radius:15px;
+}
+#sa{
+ position:relative;
+ margin-top:5vh;
+ background-color:black;
+ color:white;
+ font-size:5vh;
+}
+  </style>
+</head>
+<body>
+<!-- header section-->
+<div class="mm">
+<div class="main">
+<header class="h">
+ <div class="header">
+ <img src="https://help.nflxext.com/helpcenter/OneTrust/oneTrust_production/consent/87b6a5c0-0104-4e96-a291-092c11350111/01938dc4-59b3-7bbc-b635-c4131030e85f/logos/dd6b162f-1a32-456a-9cfe-897231c7763c/4345ea78-053c-46d2-b11e-09adaef973dc/Netflix_Logo_PMS.png" width="200px" height="100px">
+ </div>
+<div class="ls">
+  <div>
+  <select>
+   <option> English </option>
+   <option> Telugu </option>
+   <option> kanada </option>
+  </select>
+  </div>
+  <div>
+   <button id="b" onclick="sign In()"> Sign In </button>
+ </div>
+ </div>
+</header>
+<div class="d">
+<div class="d1">
+    <p> Unlimited movies,TV </p>
+	<p> shows and more </p>
+	<h2> start at <span>&#8377</span> 149. Cancle at any time </h2>
+	<span>Ready to watch? Enter your email to create or restart your membership.</span>
+	<div class="g">
+	  <input type="email" required>
+	  <button onclick="getStarted()"> GET Started </button> 
+	 </div>
+	 </div>
+</div>
+<div id="sa">
+<marquee scrollamount="13" behaviour="alternative">
+<ins>Trending Now</ins>
+</marquee>
+</div>
+<div class="flixcards">
+ <div class="ddd">
+  <a href="#"> <img src="arjun.jpg"> </a>
+ </div>
+  <div class="ddd">
+  <a href="#"> <img src="animal movie.jpg"> </a>
+  </div>
+  <div class="ddd"> 
+  <a href="#"> <img src="Brahma_Anandam.jpg"> </a>
+  </div>
+  <div class="ddd">
+   <a href="#"> <img src="kalki.webp"> </a>
+  </div>
+  <div class="ddd">
+  <a href="#"> <img src="LuckyBaskhar.jpg"> </a>
+  </div>
+  <div class="ddd">
+   <a href="#"> <img src="devara.jpg"> </a>
+ </div>
+  <div class="ddd">
+  <a href="#"> <img src="ram.jpeg"> </a>
+  </div>
+  <div class="ddd">
+   <a href="#"> <img src="hit.jpeg"> </a>
+  </div>
+  <div class="ddd">
+   <a href="#"> <img src="k.g.f.jpg"> </a>
+  </div>
+  <div class="ddd">
+   <a href="#"> <img src="kalki.webp"> </a>
+  </div>
+</div>
+  <span id="MORE"> More reasons to join </span>
+<div class="moreflex">
+<div class="morebox">
+  Cancel or switch plans anytime
+</div>
+<div class="morebox">
+ Cancel or switch plans anytime  <span class="icon">🤝</span>
+</div>
+<div class="morebox">
+  A safe place just for kids
+</div>
+<div class="morebox">
+  Watch on your favourite devices
+</div>
+<div class="morebox">
+  Stories tailored to your taste
+</div>
+</div>
+<div class="h1">
+  <h2> Frequently Asked Questions </h2>
+</div>
+<div class="qflex">
+<div class="q"> 
+  <p>What is Netflix? </p>
+  <button class="b" id="bu" onclick="hi()"> + </button> 
+</div>
+<div class="q1">
+   <p> how much does Netflix cost ? </p>
+   <button class="b1" id="bu1" > + </button>
+</div> 
+<div class="q2">
+   <p>Where can I watch?</p>
+  <button class="b2" id="bu2" onclick=""> + </button>
+</div> 
+<div class="q3">
+   <p> how do i cancel? </p>  
+<button class="b3" id="bu3"> + </button>
+</div> 
+</div> 
+<div class="r">
+  <p> Ready to watch?Enter your email to create or restart your membership. </p>
+</div>
+<div class="e">
+<div class="i">
+  <input type="email" placeholder="Email address">
+</div>
+<div class="g">
+  <button> GET Started </button>
+</div>
+</div>
+ <div id= "s"> <span class="s"> Questions? call <ins> <a href="html.html"> 000-800-919-1743 </a> </ins> </div>
+ <footer>
+  <a href="https://help.netflix.com/support/412">FAQ</a>
+  <a href="https://www.netflix.com/youraccount">Account</a>
+  <a href="http://ir.netflix.com/">Investor Relation </a>
+  <a href="https://www.netflix.com/watch"> Ways to Watch</a>
+  <a href="https://help.netflix.com/legal/privacy"> privacy </a>
+  <a href="https://help.netflix.com/legal/corpinfo"> Corporate information </a>
+  <a href="https://fast.com/"> speed Test </a>
+  <a href="https://help.netflix.com/"> Help centee </a>
+  <a href="https://media.netflix.com/"> jobs </a>
+  <a href="https://help.netflix.com/legal/termsofuse"> termsofuse </a>
+  <a href="https://help.netflix.com/contactus"> contact us </a>
+  <a href="https://www.netflix.com/in/"> cookie </a>
+  <a href="https://help.netflix.com/legal/notices"> legal notices </a>
+  <a href="https://media.netflix.com/"> Media Centre </a>
+  <a href="https://www.netflix.com/in/browse/genre/839338"> only on Netflix </a> <br>
+ <div>
+ <button id="seb"><select class="se">
+ <option> English </option>
+<option> telugu </option>
+<option>kanada </option>
+</select> </button> 
+</div>
+</footer>
+</body>
+</html>
